@@ -1,0 +1,14 @@
+WEBVTT
+
+NOTE Sample WebVTT file for Srtsmith (https://srtsmith.com/)
+
+00:01.200 --> 00:03.850 align:middle
+Welcome to <i>Srtsmith</i>,
+a browser-local subtitle converter.
+
+00:04.500 --> 00:07.100
+Convert VTT to SRT, extract clean TXT transcripts,
+or resync 23.976 to 25 fps drift.
+
+00:08.000 --> 00:10.500
+Zero uploads. UTF-8 BOM ready for Premiere Pro.

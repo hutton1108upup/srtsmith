@@ -1,0 +1,37 @@
+{
+  "name": "srtsmith",
+  "version": "1.0.0",
+  "description": "Lightweight zero-dependency subtitle converter (VTT to SRT, SRT to VTT, SRT to TXT, timestamp resync & UTF-8 BOM) — companion CLI for srtsmith.com",
+  "type": "module",
+  "main": "./src/converter.mjs",
+  "bin": {
+    "srtsmith": "./src/cli.mjs"
+  },
+  "scripts": {
+    "test": "node test/converter.test.mjs"
+  },
+  "homepage": "https://srtsmith.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hutton1108upup/srtsmith.git"
+  },
+  "keywords": [
+    "subtitle-converter",
+    "srt",
+    "vtt",
+    "webvtt",
+    "vtt-to-srt",
+    "srt-to-txt",
+    "srt-to-vtt",
+    "resync-subtitles",
+    "subtitles",
+    "closed-captions",
+    "utf8-bom",
+    "premiere-pro"
+  ],
+  "author": "Srtsmith <contact@srtsmith.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
